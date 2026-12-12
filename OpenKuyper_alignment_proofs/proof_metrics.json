@@ -1,0 +1,38 @@
+{
+  "page_mm": [
+    297,
+    210
+  ],
+  "margins_mm": 12,
+  "gutter_mm": 4,
+  "column_mm": 88.33333333333333,
+  "variants": [
+    {
+      "variant": "A_current_9p5pt",
+      "font": "Georgia, embedded TrueType",
+      "size_pt": 9.5,
+      "leading_pt": 11.875,
+      "pages": 9,
+      "text_coverage": "PASS exact lexical/punctuation preservation after whitespace-only normalization",
+      "pdf": "Kuyper_proof_A_current_9p5pt.pdf"
+    },
+    {
+      "variant": "B_minus10_8p55pt",
+      "font": "Georgia, embedded TrueType",
+      "size_pt": 8.55,
+      "leading_pt": 10.6875,
+      "pages": 7,
+      "text_coverage": "PASS exact lexical/punctuation preservation after whitespace-only normalization",
+      "pdf": "Kuyper_proof_B_minus10_8p55pt.pdf"
+    },
+    {
+      "variant": "C_minus15_8p075pt",
+      "font": "Georgia, embedded TrueType",
+      "size_pt": 8.075,
+      "leading_pt": 10.09375,
+      "pages": 7,
+      "text_coverage": "PASS exact lexical/punctuation preservation after whitespace-only normalization",
+      "pdf": "Kuyper_proof_C_minus15_8p075pt.pdf"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "source": "stored Chapter III staged exports + visually read canonical R source images; live Ch IV §1 transfer export",
+  "population": "26 configured phrase occurrences, not all translation errors",
+  "labels": {
+    "acceptable": 4,
+    "confirmed_error": 15,
+    "unresolved": 7
+  },
+  "candidate_count": 26,
+  "confirmed_replacement_approvals": 0,
+  "checks": [
+    {
+      "scenario": "CH3-001 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-001 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-002 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-002 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-003 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-003 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-004 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-004 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-005 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-005 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-006 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-006 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-007 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-007 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-008 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-008 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-009 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-009 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-010 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-010 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-011 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-011 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-012 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-012 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-013 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-013 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-014 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-014 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-015 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-015 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-016 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-016 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-017 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-017 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-018 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-018 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-019 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-019 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-020 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-020 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-021 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-021 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-022 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-022 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-023 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-023 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-024 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-024 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-025 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-025 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-026 exact original anchor",
+      "passed": true
+    },
+    {
+      "scenario": "CH3-026 contextual label",
+      "passed": true
+    },
+    {
+      "scenario": "uppercase and NBSP spans index original",
+      "passed": true
+    },
+    {
+      "scenario": "no substring false match",
+      "passed": true
+    },
+    {
+      "scenario": "new context does not inherit acceptance",
+      "passed": true
+    },
+    {
+      "scenario": "new context gets no prescribed replacement",
+      "passed": true
+    },
+    {
+      "scenario": "unknown quotation scope blocks",
+      "passed": true
+    },
+    {
+      "scenario": "missing source hash blocks",
+      "passed": true
+    },
+    {
+      "scenario": "no approval blocks",
+      "passed": true
+    },
+    {
+      "scenario": "exact bound approval yields candidate only",
+      "passed": true
+    },
+    {
+      "scenario": "stale EN snapshot blocks",
+      "passed": true
+    },
+    {
+      "scenario": "approval binds source_image_sha256",
+      "passed": true
+    },
+    {
+      "scenario": "approval binds rules_sha256",
+      "passed": true
+    },
+    {
+      "scenario": "approval binds lexicon_sha256",
+      "passed": true
+    },
+    {
+      "scenario": "approval binds new",
+      "passed": true
+    },
+    {
+      "scenario": "approval binds start",
+      "passed": true
+    },
+    {
+      "scenario": "protected span blocks",
+      "passed": true
+    },
+    {
+      "scenario": "invariant rejection leaves original",
+      "passed": true
+    },
+    {
+      "scenario": "mismatched literal span blocks",
+      "passed": true
+    },
+    {
+      "scenario": "added negation blocks",
+      "passed": true
+    },
+    {
+      "scenario": "paragraph insertion blocks",
+      "passed": true
+    },
+    {
+      "scenario": "second use of same approval blocks",
+      "passed": true
+    },
+    {
+      "scenario": "short German rendering and note pass",
+      "passed": true
+    },
+    {
+      "scenario": "missing quote metadata requests review",
+      "passed": true
+    },
+    {
+      "scenario": "unverified parentheses do not pass",
+      "passed": true
+    },
+    {
+      "scenario": "long quote follows separate rule",
+      "passed": true
+    },
+    {
+      "scenario": "bounded two-step loop reaches source-review gate",
+      "passed": true
+    },
+    {
+      "scenario": "loop target patterns removed",
+      "passed": true
+    },
+    {
+      "scenario": "no-op second pass is idempotent",
+      "passed": true
+    },
+    {
+      "scenario": "loop budget blocks before any change",
+      "passed": true
+    },
+    {
+      "scenario": "failed later step rolls whole rehearsal back",
+      "passed": true
+    },
+    {
+      "scenario": "next pass requires refreshed quote scope",
+      "passed": true
+    },
+    {
+      "scenario": "oscillating rehearsal is stopped",
+      "passed": true
+    },
+    {
+      "scenario": "new known lexical warning rejects candidate",
+      "passed": true
+    },
+    {
+      "scenario": "transfer scan has no legacy phrase hits",
+      "passed": true
+    },
+    {
+      "scenario": "transfer policy detects missing immediate English",
+      "passed": true
+    },
+    {
+      "scenario": "coverage sample present: The State is not a unity but a combination",
+      "passed": true
+    },
+    {
+      "scenario": "coverage sample present: a bond of magistracy",
+      "passed": true
+    },
+    {
+      "scenario": "coverage sample present: Always the people remains the point of departure",
+      "passed": true
+    },
+    {
+      "scenario": "coverage sample present: The concept of the state is therefore not an addition",
+      "passed": true
+    },
+    {
+      "scenario": "all on-disk inputs unchanged",
+      "passed": true
+    },
+    {
+      "scenario": "unverified quotation scope suppresses suggestions",
+      "passed": true
+    },
+    {
+      "scenario": "verified unprotected scope permits reviewed suggestion",
+      "passed": true
+    },
+    {
+      "scenario": "candidate grain and raw total reconciled",
+      "passed": true
+    },
+    {
+      "scenario": "all decisions retain no approval",
+      "passed": true
+    }
+  ],
+  "passed": 95,
+  "failed": 0,
+  "development_regression": {
+    "initial_failure": "Duplicate phrase contexts initially selected the first rule rather than the context-specific ruling.",
+    "fix": "Select matching context before occurrence deduplication.",
+    "covered_by": [
+      "CH3-003",
+      "CH3-013"
+    ]
+  },
+  "transfer_legacy_phrase_hits": 0,
+  "transfer_policy_findings": 1,
+  "comparison_plan": {
+    "question": "Does source-linked triage distinguish defects from register preferences and uncertain terminology?",
+    "grain": "one original candidate occurrence",
+    "unit": "provisional review label",
+    "presentation": "prose; three category counts, no quantitative performance comparison",
+    "limitations": "Same-agent source review; no independent gold standard, no true blind evaluation, no timing or precision/recall estimate."
+  }
+}

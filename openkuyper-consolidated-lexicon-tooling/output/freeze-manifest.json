@@ -1,0 +1,9 @@
+{
+  "lexicon_sha256": "4d574ca97ac5e39e7c4e981848e03ce858d243ad681c78be79b9b49a7be9321f",
+  "rules_sha256": "ba3e9b6a05e326594eabee1693a6715cbb89797939bc436e9e11a9372ddb45ff",
+  "engine_sha256": "85c8477123638176dd56e104262c1a344ac6bb44f4501d2ca923c80a9096188e",
+  "sample": "Ch IV \u00a71",
+  "sample_used_in_ch3_rule_examples": false,
+  "sample_visible_before_freeze": true,
+  "blind": false
+}

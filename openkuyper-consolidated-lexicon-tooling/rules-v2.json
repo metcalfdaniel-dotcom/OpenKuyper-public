@@ -1,0 +1,265 @@
+{
+  "version": "2.0",
+  "rules": [
+    {
+      "id": "CH3-001",
+      "phrase": "there is added yet this",
+      "class": "period-register",
+      "review_label": "acceptable",
+      "context_sha256": "4192a0ba6a873f2fc8dad95aa10a0e84d6e8cc70b4daf843b43b533b3b67be9c",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-002",
+      "phrase": "made ready to measure",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "4192a0ba6a873f2fc8dad95aa10a0e84d6e8cc70b4daf843b43b533b3b67be9c",
+      "suggestion": "made to fit",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-003",
+      "phrase": "hangs together with",
+      "class": "period-register",
+      "review_label": "acceptable",
+      "context_sha256": "412819d42dd3ee08f44ebdf13e4ff725c3049c59cdc9abf6a80415005a760ea1",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-004",
+      "phrase": "comes into order",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "412819d42dd3ee08f44ebdf13e4ff725c3049c59cdc9abf6a80415005a760ea1",
+      "suggestion": "is called for",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-005",
+      "phrase": "an integrating part",
+      "class": "word-choice",
+      "review_label": "confirmed_error",
+      "context_sha256": "412819d42dd3ee08f44ebdf13e4ff725c3049c59cdc9abf6a80415005a760ea1",
+      "suggestion": "an integral part",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-006",
+      "phrase": "speak along with these disputes",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "55f880398304e640009ebb46e99ad753039e9a0aa4ba4096ca1235a639da5a85",
+      "suggestion": "play a part in these disputes",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-007",
+      "phrase": "come to validity",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "55f880398304e640009ebb46e99ad753039e9a0aa4ba4096ca1235a639da5a85",
+      "suggestion": "assert itself",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-008",
+      "phrase": "into image",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "dada07da0e2667905449b6d2099180734d799c0562f300365e0c69c5f10291bd",
+      "suggestion": "give visible expression to its organic being",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-009",
+      "phrase": "international brothering",
+      "class": "historical-terminology",
+      "review_label": "unresolved",
+      "context_sha256": "dada07da0e2667905449b6d2099180734d799c0562f300365e0c69c5f10291bd",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-010",
+      "phrase": "iron-eaters",
+      "class": "historical-epithet",
+      "review_label": "unresolved",
+      "context_sha256": "e6baada0fef75f33a8f1ef523cde7e6407b09870c43aa88cc7d9f05589fa0a69",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-011",
+      "phrase": "the child of the account",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "c10cfc063ddde3821483f89ef14905d3ef5e34a2d095571358ccb50e3577b12d",
+      "suggestion": "the person left bearing the cost",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-012",
+      "phrase": "having been laid",
+      "class": "period-register",
+      "review_label": "unresolved",
+      "context_sha256": "ac57f9efba964d6d4f0b6d5b3f10075eb9f1c7d72d98ace8ac988f06f3360df3",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-013",
+      "phrase": "hangs together with",
+      "class": "period-register",
+      "review_label": "acceptable",
+      "context_sha256": "ac57f9efba964d6d4f0b6d5b3f10075eb9f1c7d72d98ace8ac988f06f3360df3",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-014",
+      "phrase": "its bond struck far tighter",
+      "class": "metaphor",
+      "review_label": "confirmed_error",
+      "context_sha256": "ac57f9efba964d6d4f0b6d5b3f10075eb9f1c7d72d98ace8ac988f06f3360df3",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-015",
+      "phrase": "animated and the unanimated fruit",
+      "class": "historical-theology",
+      "review_label": "unresolved",
+      "context_sha256": "ac57f9efba964d6d4f0b6d5b3f10075eb9f1c7d72d98ace8ac988f06f3360df3",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-016",
+      "phrase": "a more correct diplomatic relation entered",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "72e0cd8fd984646432d916705d0be8967d7ffd48600a0a8427923aec51ea9fda",
+      "suggestion": "more proper diplomatic relations emerged",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-017",
+      "phrase": "decided over the fate",
+      "class": "grammar",
+      "review_label": "confirmed_error",
+      "context_sha256": "72e0cd8fd984646432d916705d0be8967d7ffd48600a0a8427923aec51ea9fda",
+      "suggestion": "decided the fate",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-018",
+      "phrase": "in the rule",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "8ac48bba03f29b18b2cb67be7bf8c895da7269a4dbb62f809f0e31a5fd89d580",
+      "suggestion": "as a rule",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-019",
+      "phrase": "cannot let go of the corruption of sin",
+      "class": "theological-meaning",
+      "review_label": "unresolved",
+      "context_sha256": "8ac48bba03f29b18b2cb67be7bf8c895da7269a4dbb62f809f0e31a5fd89d580",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-020",
+      "phrase": "feeling nerves",
+      "class": "historical-terminology",
+      "review_label": "unresolved",
+      "context_sha256": "a4477f71531fdafe842c83ff7b037c982db9afa7177cb6921a59b20923d6a4ae",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-021",
+      "phrase": "we are not testified",
+      "class": "grammar",
+      "review_label": "confirmed_error",
+      "context_sha256": "a4477f71531fdafe842c83ff7b037c982db9afa7177cb6921a59b20923d6a4ae",
+      "suggestion": "we are not told",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-022",
+      "phrase": "Noah was the only family",
+      "class": "reference",
+      "review_label": "confirmed_error",
+      "context_sha256": "ed0d77b36d3d414362ff4cade21824e2ad2af164d2aaf4ea0acf3570943e5cdc",
+      "suggestion": "Noah’s was the only family",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-023",
+      "phrase": "self-standing persons",
+      "class": "philosophical-terminology",
+      "review_label": "unresolved",
+      "context_sha256": "ed0d77b36d3d414362ff4cade21824e2ad2af164d2aaf4ea0acf3570943e5cdc",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-024",
+      "phrase": "set on one line with",
+      "class": "idiom",
+      "review_label": "confirmed_error",
+      "context_sha256": "9c71a235f48f35949ad5f3abf7eaa407aedf73b0a2142ecdf1268bf5178272d1",
+      "suggestion": "placed on the same footing as",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-025",
+      "phrase": "world-part",
+      "class": "period-register",
+      "review_label": "acceptable",
+      "context_sha256": "ee5635e5b67bf2bf56dc442f705343ea409a9f072ef9993b250f6212098e8e9a",
+      "suggestion": null,
+      "scope": "reviewed context only",
+      "action": "report-only"
+    },
+    {
+      "id": "CH3-026",
+      "phrase": "from this it explains itself",
+      "class": "grammar",
+      "review_label": "confirmed_error",
+      "context_sha256": "ee5635e5b67bf2bf56dc442f705343ea409a9f072ef9993b250f6212098e8e9a",
+      "suggestion": "this explains",
+      "scope": "reviewed context only",
+      "action": "report-only"
+    }
+  ]
+}

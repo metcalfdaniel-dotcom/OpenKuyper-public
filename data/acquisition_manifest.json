@@ -1,0 +1,447 @@
+{
+  "nieuwengelschwoo00cali": {
+    "label": "Calisch — Nieuw Engelsch Woordenboek, 12th ed., [1890s]",
+    "status": "verified_metadata_and_files",
+    "item_url": "https://archive.org/details/nieuwengelschwoo00cali",
+    "files": [
+      {
+        "exact_remote_filename": "nieuwengelschwoo00cali_djvu.txt",
+        "remote_url": "https://archive.org/download/nieuwengelschwoo00cali/nieuwengelschwoo00cali_djvu.txt",
+        "local_relative_path": "raw/nieuwengelschwoo00cali/nieuwengelschwoo00cali_djvu.txt",
+        "size_bytes": 7286748,
+        "sha256": "53127da75d91f0d180b3aefeb8208c00396e180d626a21853fb0e9b4a14a059c",
+        "retrieved_at": "2026-10-19T18:25:22.025904+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "nieuwengelschwoo00cali_djvu.xml",
+        "remote_url": "https://archive.org/download/nieuwengelschwoo00cali/nieuwengelschwoo00cali_djvu.xml",
+        "local_relative_path": "raw/nieuwengelschwoo00cali/nieuwengelschwoo00cali_djvu.xml",
+        "size_bytes": 73396265,
+        "sha256": "e19b45bcb9fa7c990d3aa48ede117990dd3ac4ab256a97a0d61e66e14e9af27f",
+        "retrieved_at": "2026-10-19T18:27:38.447731+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "nieuwengelschwoo00cali_scandata.xml",
+        "remote_url": "https://archive.org/download/nieuwengelschwoo00cali/nieuwengelschwoo00cali_scandata.xml",
+        "local_relative_path": "raw/nieuwengelschwoo00cali/nieuwengelschwoo00cali_scandata.xml",
+        "size_bytes": 1253882,
+        "sha256": "f1c463bb00abd69ff88d8535fe47d158d62d3a3321c3ad8bfa2cb100fddcd548",
+        "retrieved_at": "2026-10-19T18:25:25.320736+00:00",
+        "cached": true
+      },
+      {
+        "local_relative_path": "raw/nieuwengelschwoo00cali/nieuwengelschwoo00cali.pdf",
+        "size_bytes": 137579792,
+        "sha256": "084b7e9dd9da75e3f9f84b06c5267148cd43e1c9dd39520509034fcaed2b09e9",
+        "retrieved_at": "2026-10-19T18:47:44.594945+00:00",
+        "exact_remote_filename": "nieuwengelschwoo00cali.pdf",
+        "remote_url": "https://archive.org/download/nieuwengelschwoo00cali/nieuwengelschwoo00cali.pdf",
+        "cached": false
+      }
+    ]
+  },
+  "gutenberg-64450": {
+    "label": "K. ten Bruggencate — Engelsch woordenboek, Part I: Engelsch-Nederlandsch",
+    "status": "optional_english_to_dutch",
+    "url": "https://www.gutenberg.org/ebooks/64450",
+    "files": [],
+    "note": "English→Dutch only. Gutenberg labels it public domain in the USA; HTML and plain text available. Verify edition date from title page; do not invert entries."
+  },
+  "hossfeld-1893": {
+    "label": "C. Hossfeld — New Pocket-Dictionary, 1893",
+    "status": "catalogue_only",
+    "url": "https://catalog.hathitrust.org/Record/100741651",
+    "files": [],
+    "note": "Catalogue evidence for English–Dutch and Dutch–English, 832 pages; holding marked pd. Entry text and direct download not verified."
+  },
+  "calisch-complete-1890-92": {
+    "label": "I. M. Calisch — New Complete Dictionary, 2nd ed., revised M. S. Calisch, [1890–92]",
+    "status": "catalogue_only",
+    "url": "https://collection.sl.nsw.gov.au/record/74VvDNLxkjm3",
+    "files": [],
+    "note": "Separate two-volume edition, not the primary Calisch scan. Open full-text download not verified."
+  },
+  "wnt": {
+    "label": "Woordenboek der Nederlandsche Taal (WNT)",
+    "status": "reference_only_rights_check",
+    "url": "https://ivdnt.org/english/documenting-the-dutch-language/lexicography/historical-dictionaries/",
+    "files": [],
+    "note": "Dutch-only historical dictionary covering 1500–1976. Do not assume free access permits bulk redistribution."
+  },
+  "wilcocke-1798": {
+    "label": "Samuel Hull Wilcocke — New and Complete Dictionary, 1798",
+    "status": "supplementary_catalogue_only",
+    "url": "https://works.www.wellcomecollection.org/works/qbxjr54x",
+    "files": [],
+    "note": "Two directions; based chiefly on Sewel. Wellcome record points to Eighteenth Century Collections Online; unrestricted download not established."
+  },
+  "dli.ministry.01428": {
+    "label": "William Sewel — A Compleat Dictionary, English and Dutch, 1766",
+    "status": "verified_metadata_and_files",
+    "item_url": "https://archive.org/details/dli.ministry.01428",
+    "files": [
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-1%2529.pdf",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29.pdf",
+        "size_bytes": 9781573,
+        "sha256": "b2fd7b24fb22960557991c637d9eb032789e4ade1d51e71f2978df1f2ac22595",
+        "retrieved_at": "2026-10-19T19:08:29.871767+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-1%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29_djvu.txt",
+        "size_bytes": 287579,
+        "sha256": "2c79012c7a411515d707b14bfbaff0a3a4491ec8e042b2bf62379985f5678cfd",
+        "retrieved_at": "2026-10-19T18:41:41.616960+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-1%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29_djvu.xml",
+        "size_bytes": 4547290,
+        "sha256": "6eda5a919b7e359973db35965f4c401bfa6b54148f47f1d7b5eb822d33b2800c",
+        "retrieved_at": "2026-10-19T18:40:53.351552+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-1%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-1%29_scandata.xml",
+        "size_bytes": 32221,
+        "sha256": "704b1e4a772b04c25e69003b4128f21e08e3daa5038582d7956f8bdd25b4be14",
+        "retrieved_at": "2026-10-19T18:40:57.517697+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-10%2529.pdf",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29.pdf",
+        "size_bytes": 9305299,
+        "sha256": "275b8ef35d4a375b101e09916258d9b841020217bddfc24723f577a1c08a6c90",
+        "retrieved_at": "2026-10-19T19:08:53.570081+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-10%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29_djvu.txt",
+        "size_bytes": 321317,
+        "sha256": "b83a056b336225978aabf5f58d8694cc095f4630a5dcfbbc5c79de5567c52c68",
+        "retrieved_at": "2026-10-19T18:41:00.663806+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-10%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29_djvu.xml",
+        "size_bytes": 5040104,
+        "sha256": "6d0d9237866889031363daeed69927a1aa4fe25b83fe3030a21d07d2bb63cbaa",
+        "retrieved_at": "2026-10-19T18:41:17.862340+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-10%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-10%29_scandata.xml",
+        "size_bytes": 32542,
+        "sha256": "ba622b0242eccc44879359dfd5cadff9844a8de1f83648e734ae8b696ff34704",
+        "retrieved_at": "2026-10-19T18:41:21.989065+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-2%2529.pdf",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29.pdf",
+        "size_bytes": 9809853,
+        "sha256": "4fe7a235d02bd18f519e9662ee9cf2062fcfdbafb1e7f23bb2aa44cc781169a6",
+        "retrieved_at": "2026-10-19T19:09:18.139406+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-2%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29_djvu.txt",
+        "size_bytes": 181764,
+        "sha256": "2c307257d4e02628e94ed7f7d1eeb8ff63733a5046ba421c55ba58ef9dd79432",
+        "retrieved_at": "2026-10-19T18:41:23.846864+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-2%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29_djvu.xml",
+        "size_bytes": 3053168,
+        "sha256": "265f028540ac915377b99a32c71e45133bf2a0f6bb04b4dee867b93bbe6b5341",
+        "retrieved_at": "2026-10-19T18:41:33.042811+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-2%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-2%29_scandata.xml",
+        "size_bytes": 32221,
+        "sha256": "65fb83fdb9dda2dfed8ee9edff8cb21b36a0bfbe3fe668c0a5ac536db7ac5b34",
+        "retrieved_at": "2026-10-19T18:41:33.875752+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-3%2529.pdf",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29.pdf",
+        "size_bytes": 9206364,
+        "sha256": "ecbca99e42ae914ff6c7568b8f50f8a9976d44c89aed6cbafc06ceb3cc647be2",
+        "retrieved_at": "2026-10-19T19:09:53.513894+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-3%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29_djvu.txt",
+        "size_bytes": 287446,
+        "sha256": "183e95ee48378f5297037de8b3ab39e06d3c414f06aca90c5cf7da6f74074591",
+        "retrieved_at": "2026-10-19T18:41:35.598322+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-3%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29_djvu.xml",
+        "size_bytes": 4538832,
+        "sha256": "28c66b31e14a75b309955fffb52ba3e78dc8b9292d7cfaddc1009a8b976d0e02",
+        "retrieved_at": "2026-10-19T18:41:58.554845+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-3%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-3%29_scandata.xml",
+        "size_bytes": 32221,
+        "sha256": "1ab75322104c15ab94117d518ae8c66676431d78b6c0ce9b7e8c61d2008325e0",
+        "retrieved_at": "2026-10-19T18:41:42.700606+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-4%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29_djvu.txt",
+        "size_bytes": 336716,
+        "sha256": "972dd64bc6647c13b357520630bb3b8bcad72747488208b0a24bc65cf6a9b9c3",
+        "retrieved_at": "2026-10-19T18:41:45.989609+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-4%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29_djvu.xml",
+        "size_bytes": 5240433,
+        "sha256": "aa7deb76990a66c8e9f83a8f480228f2c831defe3d2ff5de0bcfc5fcb467a786",
+        "retrieved_at": "2026-10-19T18:42:01.811715+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-4%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29_scandata.xml",
+        "size_bytes": 33826,
+        "sha256": "8d9912b6d09ce65a6c503798cb2355c91d730a019285bd938ead2e517cfe340c",
+        "retrieved_at": "2026-10-19T18:41:59.818229+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-5%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29_djvu.txt",
+        "size_bytes": 218969,
+        "sha256": "cd249bcf1739f242b55ee50bfc3b3addf2d247a4e85ba3fbab4e68e705f40a35",
+        "retrieved_at": "2026-10-19T18:42:01.047917+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-5%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29_djvu.xml",
+        "size_bytes": 3690190,
+        "sha256": "75d830c79b17e3795360f2042f938720a942dceaacfad2e2b0d74eddea14df67",
+        "retrieved_at": "2026-10-19T18:42:13.346894+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-5%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29_scandata.xml",
+        "size_bytes": 33826,
+        "sha256": "d91263de1576db842424275d9cde227626414b42bcf6c05b91a600b5225a6487",
+        "retrieved_at": "2026-10-19T18:42:02.767588+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-6%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29_djvu.txt",
+        "size_bytes": 292398,
+        "sha256": "2299724d99df7f0ceda5caed051ad3ebbbd412455f6812e741fbbd8378af9640",
+        "retrieved_at": "2026-10-19T18:42:04.820593+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-6%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29_djvu.xml",
+        "size_bytes": 4418669,
+        "sha256": "b803fab267a4436e2d1d2c0c95b4e8368660cf5a085c31717139eb697f19afab",
+        "retrieved_at": "2026-10-19T18:42:11.560776+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-6%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29_scandata.xml",
+        "size_bytes": 33826,
+        "sha256": "617ccca15a4a9754f5f6657232b4174ab7b37144d906db190171ce9ecad13ad1",
+        "retrieved_at": "2026-10-19T18:42:14.981247+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-7%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29_djvu.txt",
+        "size_bytes": 417573,
+        "sha256": "ddede283d98ae34d2f6e677e6ee8d60fdb0efedad3b4cf1ebde7a15deabd476e",
+        "retrieved_at": "2026-10-19T18:42:15.477609+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-7%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29_djvu.xml",
+        "size_bytes": 6535556,
+        "sha256": "be43954531d9c632c146194dfe980c603c7c6d54dbf6ee59a5afab5cbb53a9ac",
+        "retrieved_at": "2026-10-19T18:42:35.666079+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-7%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29_scandata.xml",
+        "size_bytes": 33826,
+        "sha256": "2430de9936d5eed7423a1e5493e60a8ad2ee4bee2d5e7bcd72dff33fb5192d35",
+        "retrieved_at": "2026-10-19T18:42:18.263223+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-8%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29_djvu.txt",
+        "size_bytes": 389796,
+        "sha256": "086ce29582482aa47ccae0c57628adf2c030968851495a3f78e06e784a77a5f8",
+        "retrieved_at": "2026-10-19T18:42:51.910103+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-8%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29_djvu.xml",
+        "size_bytes": 6037598,
+        "sha256": "d933a4ab48626822ec56078b54ddb5248b5e7f03c24c5ab20a1f8dae8fe1c49d",
+        "retrieved_at": "2026-10-19T18:42:55.066383+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-8%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29_scandata.xml",
+        "size_bytes": 32221,
+        "sha256": "6bb50cac59bd6973f6c9769d3e1cb79f3fa160f41b343d0ac1cec8a30c75bb00",
+        "retrieved_at": "2026-10-19T18:42:54.612914+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29_djvu.txt",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-9%2529_djvu.txt",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29_djvu.txt",
+        "size_bytes": 339915,
+        "sha256": "77088edb2c9d33e53a7d94939d0c285d8a28fc790c653a9a034647615b83e420",
+        "retrieved_at": "2026-10-19T18:43:53.269354+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29_djvu.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-9%2529_djvu.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29_djvu.xml",
+        "size_bytes": 5159339,
+        "sha256": "183a22166f90278f97b69f9a6bd8b346892738b07690550e888b4f17103666a5",
+        "retrieved_at": "2026-10-19T18:45:08.488889+00:00",
+        "cached": true
+      },
+      {
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29_scandata.xml",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-9%2529_scandata.xml",
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29_scandata.xml",
+        "size_bytes": 32221,
+        "sha256": "7a9454a264a6b9949086a87c5c37be31405dff150071b2e109e6701b87d7e983",
+        "retrieved_at": "2026-10-19T18:45:10.822582+00:00",
+        "cached": true
+      },
+      {
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29.pdf",
+        "size_bytes": 9796144,
+        "sha256": "fc1800bcb55472691439058a8fed371eeff8964e8520c898157d5304d3406857",
+        "retrieved_at": "2026-10-19T19:10:23.197535+00:00",
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-4%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-4%2529.pdf",
+        "cached": false
+      },
+      {
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29.pdf",
+        "size_bytes": 10141331,
+        "sha256": "a24105c6a878211f6a8c1753d16edc85172c9ff25822b215c5ce7f7f0a099bce",
+        "retrieved_at": "2026-10-19T19:12:08.258624+00:00",
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-5%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-5%2529.pdf",
+        "cached": false
+      },
+      {
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29.pdf",
+        "size_bytes": 9803886,
+        "sha256": "3c3b83ba63ba8385e9d0ebd9ea24be3c0699cb842db86314fb152ef094960a62",
+        "retrieved_at": "2026-10-19T19:12:44.414828+00:00",
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-6%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-6%2529.pdf",
+        "cached": false
+      },
+      {
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29.pdf",
+        "size_bytes": 9781436,
+        "sha256": "240a76e8469756be6ffcaaf186b5bece0800b2bb8a30accd1c164f915e666ba3",
+        "retrieved_at": "2026-10-19T19:13:36.362073+00:00",
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-7%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-7%2529.pdf",
+        "cached": false
+      },
+      {
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29.pdf",
+        "size_bytes": 9022513,
+        "sha256": "ccda18102625ab11dc7da96b9b0109edad7e6e2087c1ba7c643aaf33fd42f551",
+        "retrieved_at": "2026-10-19T19:13:46.120338+00:00",
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-8%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-8%2529.pdf",
+        "cached": false
+      },
+      {
+        "local_relative_path": "raw/dli.ministry.01428/9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29.pdf",
+        "size_bytes": 9243769,
+        "sha256": "e1f6fd3ce3307d5444f3c1641036e0e71d311e1aeb7032b3462dd37fe27a1363",
+        "retrieved_at": "2026-10-19T19:14:50.298494+00:00",
+        "exact_remote_filename": "9800.3836-A%20Compleat%20Dictionary%20%3B%20English%20and%20Dutch%2C%20To%20Which%20is%20Added%20a%20Grammer%20for%20Both%20Languages%20%28part-9%29.pdf",
+        "remote_url": "https://archive.org/download/dli.ministry.01428/9800.3836-A%2520Compleat%2520Dictionary%2520%253B%2520English%2520and%2520Dutch%252C%2520To%2520Which%2520is%2520Added%2520a%2520Grammer%2520for%2520Both%2520Languages%2520%2528part-9%2529.pdf",
+        "cached": false
+      }
+    ]
+  }
+}

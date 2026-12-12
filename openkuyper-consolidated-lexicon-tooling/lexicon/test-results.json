@@ -1,0 +1,135 @@
+{
+  "passed": 32,
+  "failed": 0,
+  "checks": [
+    {
+      "test": "sole source configuration",
+      "passed": true
+    },
+    {
+      "test": "complete working export count reconciles SQL",
+      "passed": true
+    },
+    {
+      "test": "all raw row parents match sole source",
+      "passed": true
+    },
+    {
+      "test": "normalizes NFC case and whitespace",
+      "passed": true
+    },
+    {
+      "test": "overheid authority handling",
+      "passed": true
+    },
+    {
+      "test": "overheid never rewrites",
+      "passed": true
+    },
+    {
+      "test": "kring authority handling",
+      "passed": true
+    },
+    {
+      "test": "kring never rewrites",
+      "passed": true
+    },
+    {
+      "test": "recht authority handling",
+      "passed": true
+    },
+    {
+      "test": "recht never rewrites",
+      "passed": true
+    },
+    {
+      "test": "natuurrecht authority handling",
+      "passed": true
+    },
+    {
+      "test": "natuurrecht never rewrites",
+      "passed": true
+    },
+    {
+      "test": "Proposed is not inferred from confidence",
+      "passed": true
+    },
+    {
+      "test": "Under Review is not inferred from confidence",
+      "passed": true
+    },
+    {
+      "test": "Evidence only is not inferred from confidence",
+      "passed": true
+    },
+    {
+      "test": "Deprecated is not inferred from confidence",
+      "passed": true
+    },
+    {
+      "test": "Locked is not inferred from confidence",
+      "passed": true
+    },
+    {
+      "test": "schema default Locked is never invented",
+      "passed": true
+    },
+    {
+      "test": "canonical basis does not promote Proposed",
+      "passed": true
+    },
+    {
+      "test": "historical evidence cannot become an approval",
+      "passed": true
+    },
+    {
+      "test": "first occurrence treatment preserved",
+      "passed": true
+    },
+    {
+      "test": "first occurrence guidance retained",
+      "passed": true
+    },
+    {
+      "test": "contextual disallowed prose not split into universal bans",
+      "passed": true
+    },
+    {
+      "test": "source matching prefers multiword term",
+      "passed": true
+    },
+    {
+      "test": "no substring lemma match",
+      "passed": true
+    },
+    {
+      "test": "not found does not consult legacy sources",
+      "passed": true
+    },
+    {
+      "test": "foreign legacy row refused",
+      "passed": true
+    },
+    {
+      "test": "real Evidence-only row remains evidence",
+      "passed": true
+    },
+    {
+      "test": "snapshot fresh now",
+      "passed": true
+    },
+    {
+      "test": "entry body cache includes consolidated body",
+      "passed": true
+    },
+    {
+      "test": "live exact lookup includes historical evidence",
+      "passed": true
+    },
+    {
+      "test": "live lookup uses same source",
+      "passed": true
+    }
+  ],
+  "scope": "Adapter/safety behavior, not semantic accuracy or approval of translations"
+}

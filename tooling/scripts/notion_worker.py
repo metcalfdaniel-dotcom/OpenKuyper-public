@@ -3,9 +3,9 @@
 OpenKuyper Notion Worker — Bidirectional Termbase Sync Agent
 
 Usage:
-    python scripts/notion_worker.py --once          # Single sync run
-    python scripts/notion_worker.py --once --dry-run # Preview without writes
-    python scripts/notion_worker.py --daemon        # Continuous sync every 5 min
+    python tooling/scripts/notion_worker.py --once          # Single sync run
+    python tooling/scripts/notion_worker.py --once --dry-run # Preview without writes
+    python tooling/scripts/notion_worker.py --daemon        # Continuous sync every 5 min
 
 Phases:
     1. DETECT   — Query Notion for changed terms/senses since last checkpoint

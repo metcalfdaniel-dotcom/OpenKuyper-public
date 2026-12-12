@@ -1,41 +1,72 @@
 # OpenKuyper
 
-An English translation of Abraham Kuyper's *Antirevolutionaire Staatkunde*
-(Vol. 1, 1916–17), built in public view from the Dutch original: cleaned OCR,
-draft-and-adjudication translation pipeline, sentence-correspondence
-alignment, and lexicon tooling. Work in progress — chapters are marked
-Drafted until reviewed.
+An English translation of Abraham Kuyper's *Antirevolutionaire Staatkunde*,
+Volume 1 (1916–17), prepared for English readers with the Dutch original
+alongside. Kuyper's political theology and constitutional argument are dense
+and historically situated, and the translation keeps his argument,
+terminology, and sentence structure available to readers who do not read
+Dutch.
 
-## Sources and provenance
+## The source text
 
-Dutch page scans are public-domain copies via the Internet Archive
-(see NOTICE.md for identifiers, collections, and the public-domain basis).
-Dutch OCR text in `source-materials/` and `manuscript/` is transcribed from
-those scans. The English translation is the project author's own work
-(CC BY 4.0, see NOTICE.md).
+The Dutch text is Abraham Kuyper's (1837–1920) *Antirevolutionaire
+Staatkunde*, published in two volumes by J.H. Kok in Kampen in 1916. Page
+scans come from the Internet Archive:
+
+- Volume 1: https://archive.org/details/antirevolutionai01kuyp (Princeton /
+  Americana collections)
+- Volume 2: https://archive.org/details/antirevolutiona02kuyp (University of
+  Toronto / Robarts collections)
+
+The Dutch text and the scans are in the public domain by age. NOTICE.md
+records the basis and the identifiers to cite.
+
+## The English translation
+
+The English translation is a working translation by Daniel Metcalf, prepared
+with machine assistance and human revision. These are working drafts, not
+finally reviewed text. Volume 1 has the Foreword and chapters 1 through 9.
+Volume 2 has the complete Dutch OCR text and English chapter files for ten
+chapters. docs/STATUS.md records what is present for each part.
 
 ## Method
 
-Dutch text is OCR-cleaned against the printed page, translated through
-multiple drafts plus adjudication, and aligned sentence-by-sentence under a
-documented correspondence schema (1:1 by default; every merge/split
-deviation rule-labelled). Paragraphing follows the printed indents.
-Alignment evidence lives in `OpenKuyper_alignment_proofs/` and
-`work/ch3_s7_s8/`; terminology is checked against the project lexicon
-(`termbase/`, `openkuyper-consolidated-lexicon-tooling/`).
+The OCR text is checked against the printed page before it is used. English
+drafts are adjudicated sentence by sentence against the Dutch, with one
+English sentence for one Dutch sentence by default and every deviation
+labeled with a rule. Paragraph breaks follow the printed indents. A termbase
+and a terminology protocol fix the rendering of recurring terms. Translator's
+notes explain choices where the Dutch is ambiguous.
 
-## Contents
+See docs/METHOD.md for the full method.
 
-- `manuscript/` — chapter texts and page records (Vol. 1)
-- `volume-01/` — Foreword (NL/EN)
-- `source-materials/` — Dutch source texts and scans (public domain, see NOTICE)
-- `OpenKuyper_alignment_proofs/` — NL→EN alignment proofs
-- `work/` — worked examples (state-capitalization pass; Ch. III §§7–8 review)
-- `termbase/`, `config/`, `workflow/` — terminology rules and checker
-- `openkuyper-consolidated-lexicon-tooling/`, `scripts/`, `pipeline/` — lexicon tooling and translation pipeline code (MIT, see LICENSE)
+## Repository layout
 
-## Licence
+The repository separates source text, translation, documentation, proof
+output, and code so that each part can be cited on its own.
 
-Per-component: public-domain Dutch sources and scans (NOTICE.md);
-English translation and project texts CC BY 4.0 (NOTICE.md);
-software MIT (LICENSE).
+- `manuscript/` — Dutch source and English translation by chapter, plus front matter.
+- `source-materials/` — Dutch scans, OCR texts, and comparison corpora.
+- `docs/` — method, status, and worked examples.
+- `proofs/` — alignment and typography proof output.
+- `tooling/` — pipeline code, termbase, and the terminology checker.
+
+## Citation
+
+Dutch text: Kuyper, Abraham. *Antirevolutionaire Staatkunde*. Kampen: J.H.
+Kok, 1916. Internet Archive, antirevolutionai01kuyp.
+
+Translation: Kuyper, Abraham. *Antirevolutionaire Staatkunde*, Vol. 1. Trans.
+Daniel Metcalf. This repository, chapter and section.
+
+Scans: Internet Archive, antirevolutionai01kuyp (Vol. 1) and
+antirevolutiona02kuyp (Vol. 2).
+
+## License
+
+The English translation is licensed under CC BY 4.0, with attribution to
+Daniel Metcalf. The Dutch text and the scans are in the public domain. The
+tooling is licensed under MIT (see LICENSE).
+
+This translation is not affiliated with or endorsed by any publisher or
+rights holder of later editions.

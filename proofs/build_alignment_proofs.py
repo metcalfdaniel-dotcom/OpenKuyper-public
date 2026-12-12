@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape
 import pymupdf as fitz
 import base64,io,json,re,hashlib,zipfile,shutil
 
-OUT=Path('/data/OpenKuyper_alignment_proofs');OUT.mkdir(exist_ok=True)
+OUT=Path('/data/proofs');OUT.mkdir(exist_ok=True)
 src=Path('/data/Kuyper_original.html')
 soup=BeautifulSoup(src.read_text(),'html.parser');rows=soup.select('.row')
 fonts='/usr/share/fonts/msttcore/'

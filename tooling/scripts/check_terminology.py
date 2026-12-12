@@ -6,7 +6,7 @@ Scans all English translation files for term variants and flags inconsistencies.
 Reads required terms from the glossary and checks for common misspellings/variants.
 
 Usage:
-    python workflow/check_terminology.py [path_to_editions_dir]
+    python tooling/scripts/check_terminology.py [path_to_editions_dir]
 """
 
 import os

@@ -32,7 +32,7 @@ import sys
 # recorded in each finding so the reviewer can see what to substitute.
 # ---------------------------------------------------------------------------
 
-TERMBASE_PATH = os.path.expanduser("~/OpenKuyper/termbase/kuyper_termbase.json")
+TERMBASE_PATH = os.path.expanduser("~/OpenKuyper/tooling/termbase/kuyper_termbase.json")
 
 # (rule_id, compiled pattern, description, approved rendering per Ruleset v1)
 TEXT_RULES: list[tuple[str, re.Pattern[str], str, str]] = [

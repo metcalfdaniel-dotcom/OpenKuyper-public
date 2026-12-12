@@ -6,7 +6,7 @@ Prepared 19 October 2026 from the attached Kuyper_Vol1_3col_Foreword_ChI_ChII.ht
 
 These are corrected-span TYPOGRAPHY PROOFS, not a corrected full edition. Three units have been reconstructed and manually checked for matching source spans: Foreword printed p. VII; complete Chapter I section 1, printed pp. 1–3; complete Chapter II section 4, printed pp. 92–93. The two complete sections use shared section-level units, not independently paired page slices. Internal output-page breaks are not claimed to be bilingual alignment anchors.
 
-No Notion manuscript, original HTML, scan, or original PDF has been modified. The full 213-page WORKING_PROOF PDF generated separately retains known defects and is not the recommended publication file.
+No Notion manuscript, original HTML, scan, or original PDF has been modified. The full 213-page WORKING_PROOF PDF produced separately retains known defects and is not the recommended publication file.
 
 ## Typography results
 
@@ -64,7 +64,7 @@ Inspection of the live section-7 Dutch page confirms a full section-7 witness ex
 
 ## Root-cause certainty
 
-The attachment demonstrably mixes apparatus into the English stream and applies unsafe/mismatched page cuts. The actual code that generated this 99-row artifact, and its applicable AGENTS.md, were not available in this sandbox. A separate older reader-generation pipeline was found but not assumed to be the target pipeline. The exact upstream algorithm responsible for these defects has therefore NOT been established. These proof repairs use explicit inspected anchors, not a guessed correction to repository code. No claim is made that an upstream repository has been fixed.
+The attachment demonstrably mixes apparatus into the English stream and applies unsafe/mismatched page cuts. The actual code that produced this 99-row output, and its applicable AGENTS.md, were not available in this sandbox. A separate older reader pipeline was found but not assumed to be the target pipeline. The exact upstream algorithm responsible for these defects has therefore NOT been established. These proof repairs use explicit inspected anchors, not a guessed correction to repository code. No claim is made that an upstream repository has been fixed.
 
 ## Validation
 
@@ -98,6 +98,6 @@ Run:
 
     python3 /data/build_alignment_proofs.py
 
-The script currently uses sandbox absolute paths; adjust paths/font locations when transferring to the repository. It writes outputs under /data/OpenKuyper_alignment_proofs. All source text and image-row mappings for the three proof units are recorded in alignment_manifest.json.
+The script currently uses sandbox absolute paths; adjust paths/font locations when transferring to the repository. It writes outputs under /data/proofs. All source text and image-row mappings for the three proof units are recorded in alignment_manifest.json.
 
 Approve B provisionally, choose A or C, or request a revised proof. The complete edition remains unapproved.

@@ -6,9 +6,9 @@ Renders two markdown translations side-by-side in HTML.
 Useful for reviewing Dutch source against English translation paragraph-by-paragraph.
 
 Usage:
-    python scripts/compare_translations.py \
-        volume-01/foreword.nl.md \
-        volume-01/foreword.en.md \
+    python tooling/scripts/compare_translations.py \
+        manuscript/front-matter/foreword.nl.md \
+        manuscript/front-matter/foreword.en.md \
         --output foreword_comparison.html
 
     open foreword_comparison.html
